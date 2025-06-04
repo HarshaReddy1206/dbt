@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: base_schema
+    schema: base
+    tables:
+      - name: users
+      - name: products
+      - name: orders
