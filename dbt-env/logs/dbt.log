@@ -1,0 +1,29 @@
+[0m11:44:57.598212 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B541F08A30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B543D45330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B543D45150>]}
+
+
+============================== 11:44:57.607979 | 923cbf4b-95ba-4ab5-8c8c-8e4348e66ceb ==============================
+[0m11:44:57.607979 [info ] [MainThread]: Running with dbt=1.9.6
+[0m11:44:57.608746 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\hboreddy\\.dbt', 'debug': 'False', 'fail_fast': 'False', 'log_path': 'logs', 'warn_error': 'None', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'log_format': 'default', 'introspect': 'True', 'target_path': 'None', 'invocation_command': 'dbt init', 'send_anonymous_usage_stats': 'True'}
+[0m11:45:28.576516 [debug] [MainThread]: Starter project path: C:\Users\hboreddy\OneDrive - Endava Solutions, LLC\dbt\dbt-env\lib\site-packages\dbt\include\starter_project
+[0m11:45:28.824507 [info ] [MainThread]: 
+Your new dbt project "dbt_my_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m11:45:28.830559 [info ] [MainThread]: Setting up your profile.
+[0m11:53:20.795507 [info ] [MainThread]: Profile dbt_my_project written to C:\Users\hboreddy\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m11:53:20.822625 [debug] [MainThread]: Command `dbt init` succeeded at 11:53:20.817249 after 503.37 seconds
+[0m11:53:20.828037 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B541F08A30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B543D45060>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B543D7FAF0>]}
+[0m11:53:20.830053 [debug] [MainThread]: Flushing usage events
+[0m11:53:22.620150 [debug] [MainThread]: An error was encountered while trying to flush usage events
